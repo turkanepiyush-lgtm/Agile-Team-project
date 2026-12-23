@@ -1,34 +1,88 @@
-SET A – AGILE MANIFESTO ANALYSIS
+# Agile Team Project
 
-1. Four Agile Values
+## Set A – Agile Manifesto Analysis
 
-1. Individuals and Interactions over Processes and Tools: Team communication and collaboration are more important.
+### 1. Four Agile Values
 
-2. Working Software over Comprehensive Documentation: Delivering working software is more important than lengthy documentation.
+1. Individuals and Interactions over Processes and Tools.
+2. Working Software over Comprehensive Documentation.
+3. Customer Collaboration over Contract Negotiation.
+4. Responding to Change over Following a Plan.
 
-3. Customer Collaboration over Contract Negotiation: Developers should regularly communicate with customers.
-
-4. Responding to Change over Following a Plan: Teams should accept changing requirements.
-
-2. Twelve Agile Principles
+### 2. Twelve Agile Principles
 
 1. Customer satisfaction through early and continuous delivery.
 2. Welcome changing requirements.
 3. Deliver working software frequently.
-4. Business people and developers work together daily.
+4. Business people and developers work together.
 5. Build projects around motivated individuals.
 6. Face-to-face communication is effective.
 7. Working software is the primary measure of progress.
 8. Maintain a sustainable development pace.
-9. Focus on technical excellence and good design.
+9. Continuous attention to technical excellence.
 10. Simplicity is essential.
-11. Self-organizing teams produce the best solutions.
+11. Self-organizing teams create better solutions.
 12. Regularly reflect and improve team performance.
 
-3. Real-World Examples
+### 3. Real-World Examples
 
-Example 1: An online shopping application adds a new payment option based on customer feedback.
+1. Customer Satisfaction: Delivering a website early to get customer feedback.
+2. Welcome Change: Adding new features based on customer requirements.
+3. Team Collaboration: Developers and customers regularly discuss project progress.
 
-Example 2: A software team delivers new features every two weeks.
+### 4. Team Formation and Project Selection
 
-Example 3: Team members conduct daily meetings to discuss project progress.
+Project Name: Student Task Management System
+
+Team Members:
+- Student A
+- Student B
+- Student C
+
+Project Description:
+A web application that helps students manage their daily tasks and assignments.
+
+## Set B – GitHub Repository Setup
+
+### 1. Repository Creation
+Repository Name: Agile-Team-project
+
+### 2. Branching Strategy
+
+- Main Branch: Contains stable project code.
+- Feature Branches: Used for developing individual features.
+
+Example:
+- main
+- feature-login
+
+### 3. Tools and Technologies
+
+- GitHub
+- Agile Board
+- Markdown
+- HTML
+- CSS
+- JavaScript
+
+## Set C – Agile Board Setup
+
+### Board Columns
+
+1. Backlog
+2. To Do
+3. In Progress
+4. Review
+5. Done
+
+### User Stories / Tasks
+
+1. As a student, I want to register an account.
+2. As a student, I want to login securely.
+3. As a student, I want to add new tasks.
+4. As a student, I want to update task details.
+5. As a student, I want to view completed tasks.
+
+### Conclusion
+
+This project helped us understand Agile methodology, GitHub repository management, branching strategy and Agile board management.
